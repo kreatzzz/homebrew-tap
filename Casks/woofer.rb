@@ -1,6 +1,6 @@
 cask "woofer" do
-  version "0.4.0"
-  sha256 "b45475ca8679752b033ad3e41c9a43d9f81bf4760b3bbb3de12688b819f93117"
+  version "0.5.0"
+  sha256 "c7b2476503b3c78650c36fcb96fdf5c5ebe9ad56fbc28efbad7437e5d6d9e850"
 
   url "https://github.com/kreatzzz/woofer/releases/download/v#{version}/woofer-v#{version}-macos-universal.dmg"
   name "Woofer"
